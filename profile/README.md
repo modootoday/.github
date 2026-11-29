@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-11-29 13:42 KST. 1) pmcp: chore: release pmcp 0.38.0 (2시간 전). 2) pmcp: feat(antigravity,pty,sessions): normalize Antigravity 1.5.18 hosting, wake-open, EditRequest, and opt-in foreign-claimant denial (2시간 전). 3) datalab-extension-mcp: release 1.18.7 (7시간 전). 4) datalab-extension-mcp: release 1.18.6 (12시간 전). 5) datalab-extension-mcp: release 1.18.5 (16시간 전). 6) datalab-extension-mcp: docs docs-20261128T102800Z (18시간 전). 7) pmcp: chore: release pmcp 0.37.7 (2일 전). 8) pmcp: fix(remote): a sign-in is sent only to the API origin it was granted for (2일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-11-29 23:47 KST. 1) pmcp: chore: release pmcp 0.40.0 (1시간 전). 2) pmcp: feat(tui): add 5k scrollback, Copy Mode with incremental search, OSC 52 clipboard, mouse capture, and DEC Mode 2026 sync draw (1시간 전). 3) datalab-extension-mcp: release 1.19.0 (2시간 전). 4) pmcp: chore: release pmcp 0.39.3 (2시간 전). 5) pmcp: fix(pty,tui,hooks): non-blocking UI attach/drain, SIGWINCH and detach size restore, footer-scoped busy, fit-width/clipped, detach hints, and owners self-check (2시간 전). 6) marketplace: chore(marketplace): remove datalab-tools plugin (absorbed into datalab-extension-mcp) (3시간 전). 7) datalab-extension-mcp: release 1.18.8 (4시간 전). 8) datalab-extension-mcp: release 1.18.7 (18시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-11-29 13:42 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-11-29 23:47 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.38.0 (2시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(antigravity,pty,sessions): normalize Antigravity 1.5.18 hosting, wake-open, EditRequest, and opt-in foreign-claimant denial (2시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.7 (7시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.6 (12시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.5 (16시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: docs docs-20261128T102800Z (18시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.37.7 (2일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(remote): a sign-in is sent only to the API origin it was granted for (2일 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.40.0 (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui): add 5k scrollback, Copy Mode with incremental search, OSC 52 clipboard, mouse capture, and DEC Mode 2026 sync draw (1시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.19.0 (2시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.39.3 (2시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(pty,tui,hooks): non-blocking UI attach/drain, SIGWINCH and detach size restore, footer-scoped busy, fit-width/clipped, detach hints, and owners self-check (2시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: chore(marketplace): remove datalab-tools plugin (absorbed into datalab-extension-mcp) (3시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.8 (4시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.7 (18시간 전)
 
 </details>
 
