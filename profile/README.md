@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 18:25 KST. 1) jekyll-theme-modootoday: build(deps-dev): Bump the dev group across 1 directory with 2 updates (#8) (1일 전). 2) specfold: release: 0.13.0 (2일 전). 3) pmcp: chore: release pmcp 0.44.2 (3일 전). 4) pmcp: fix(sessions): message ids from one process sort in the order sent (3일 전). 5) pmcp: chore: release pmcp 0.44.1 (3일 전). 6) pmcp: fix(pty,tui): review fixes for the emit fallback and own attaches (3일 전). 7) specfold: feat(mv): a move to another owner carries its ratcheted counts (3일 전). 8) jekyll-theme-modootoday: chore(release): 1.8.1 (3일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-05 05:06 KST. 1) pmcp: chore: release pmcp 0.44.3 (11시간 전). 2) pmcp: fix(sessions): mail follows the desk from a submodule; read mail stays findable (12시간 전). 3) jekyll-theme-modootoday: build(deps-dev): Bump the dev group across 1 directory with 2 updates (#8) (1일 전). 4) specfold: release: 0.13.0 (3일 전). 5) pmcp: chore: release pmcp 0.44.2 (3일 전). 6) pmcp: fix(sessions): message ids from one process sort in the order sent (3일 전). 7) specfold: feat(mv): a move to another owner carries its ratcheted counts (3일 전). 8) jekyll-theme-modootoday: chore(release): 1.8.1 (4일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-04 18:25 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-05 05:06 KST 기준)</summary>
 
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.3 (11시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): mail follows the desk from a submodule; read mail stays findable (12시간 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: build(deps-dev): Bump the dev group across 1 directory with 2 updates (#8) (1일 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.13.0 (2일 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.13.0 (3일 전)
 - <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.2 (3일 전)
 - <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): message ids from one process sort in the order sent (3일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.1 (3일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(pty,tui): review fixes for the emit fallback and own attaches (3일 전)
 - <a href="https://github.com/modootoday/specfold">specfold</a>: feat(mv): a move to another owner carries its ratcheted counts (3일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.8.1 (3일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.8.1 (4일 전)
 
 </details>
 
