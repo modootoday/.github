@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-06 13:56 KST. 1) specfold: release: 0.14.0 (7시간 전). 2) specfold: test(contract): the set preview comparison no longer depends on the second it runs in (7시간 전). 3) specfold: feat(budgets): a gitlink nested in another is its own repository for B1 (9시간 전). 4) pmcp: chore: release pmcp 0.45.0 (10시간 전). 5) pmcp: style(tests): format the busy and held wake test (10시간 전). 6) pmcp: chore(scripts): drop the redis verify GEMINI.md link (11시간 전). 7) pmcp: feat(sessions)!: direct mail wakes an idle recipient by default, and the sender sees what happened (12시간 전). 8) specfold: docs(agents): CLAUDE.md links to the root AGENTS.md (15시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-06 23:54 KST. 1) humanymous: feat(browser): upgrade meari to v0.3 with GPU renderer and quiet fonts (1시간 전). 2) meari: feat(meari-native): add Auto GPU renderer choice and quiet font fallback (1시간 전). 3) pmcp: chore: release pmcp 0.47.0 (5시간 전). 4) pmcp: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (5시간 전). 5) pmcp: chore: release pmcp 0.46.0 (7시간 전). 6) pmcp: feat(sessions): follow up undelivered direct mail with one rewake, then one notice (7시간 전). 7) specfold: release: 0.15.0 (9시간 전). 8) specfold: feat(budgets): own_submodules lets a budget judge the repository's own submodules (9시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-06 13:56 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-06 23:54 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.14.0 (7시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: test(contract): the set preview comparison no longer depends on the second it runs in (7시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(budgets): a gitlink nested in another is its own repository for B1 (9시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.45.0 (10시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: style(tests): format the busy and held wake test (10시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore(scripts): drop the redis verify GEMINI.md link (11시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions)!: direct mail wakes an idle recipient by default, and the sender sees what happened (12시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: docs(agents): CLAUDE.md links to the root AGENTS.md (15시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(browser): upgrade meari to v0.3 with GPU renderer and quiet fonts (1시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari-native): add Auto GPU renderer choice and quiet font fallback (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.47.0 (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.46.0 (7시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions): follow up undelivered direct mail with one rewake, then one notice (7시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.15.0 (9시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(budgets): own_submodules lets a budget judge the repository's own submodules (9시간 전)
 
 </details>
 
