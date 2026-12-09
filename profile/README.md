@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-09 02:31 KST. 1) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (5시간 전). 2) humanymous: feat(images): qualify multi-arch rust runtime image and nonroot probe (5시간 전). 3) humanymous: feat(node): qualify linux-x64-gnu addon via separated pilot harness (7시간 전). 4) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (10시간 전). 5) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (14시간 전). 6) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (16시간 전). 7) pmcp: chore: release pmcp 0.47.0 (2일 전). 8) pmcp: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (2일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-09 12:04 KST. 1) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (2분 전). 2) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (2시간 전). 3) humanymous: test(collector): derive expected engine_version from CARGO_PKG_VERSION (3시간 전). 4) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (15시간 전). 5) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (20시간 전). 6) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (23시간 전). 7) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (1일 전). 8) pmcp: chore: release pmcp 0.47.0 (2일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-09 02:31 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-09 12:04 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (5시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(images): qualify multi-arch rust runtime image and nonroot probe (5시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(node): qualify linux-x64-gnu addon via separated pilot harness (7시간 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (10시간 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (14시간 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (16시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (2분 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (2시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: test(collector): derive expected engine_version from CARGO_PKG_VERSION (3시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (15시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (20시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (23시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (1일 전)
 - <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.47.0 (2일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (2일 전)
 
 </details>
 
