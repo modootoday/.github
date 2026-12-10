@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 04:43 KST. 1) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (16시간 전). 2) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (18시간 전). 3) humanymous: test(collector): derive expected engine_version from CARGO_PKG_VERSION (20시간 전). 4) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (1일 전). 5) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (1일 전). 6) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (1일 전). 7) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (1일 전). 8) pmcp: chore: release pmcp 0.47.0 (3일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 21:09 KST. 1) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전). 2) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 3) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전). 4) humanymous: test(collector): derive expected engine_version from CARGO_PKG_VERSION (1일 전). 5) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (2일 전). 6) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (2일 전). 7) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2일 전). 8) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (2일 전).",
   "activity_items": [
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
+      "msg": "fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2)",
+      "when": "13시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
       "msg": "feat(hooks): read arks as git in the git guards and add git.kinetic_switch",
-      "when": "16시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "humanymous",
       "url": "https://github.com/modootoday/humanymous",
       "msg": "chore(release): record npm, PyPI and RubyGems OIDC publisher evidence",
-      "when": "18시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "humanymous",
       "url": "https://github.com/modootoday/humanymous",
       "msg": "test(collector): derive expected engine_version from CARGO_PKG_VERSION",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8)",
-      "when": "1일 전"
+      "when": "2일 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7)",
-      "when": "1일 전"
+      "when": "2일 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "feat(meari): integrate canvas, events, headless, and TSX upgrades (#6)",
-      "when": "1일 전"
+      "when": "2일 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5)",
-      "when": "1일 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore: release pmcp 0.47.0",
-      "when": "3일 전"
+      "when": "2일 전"
     }
   ],
-  "activity_stamp": "2026-12-10 04:43 KST",
+  "activity_stamp": "2026-12-10 21:09 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
