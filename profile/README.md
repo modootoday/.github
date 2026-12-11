@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 21:09 KST. 1) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전). 2) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 3) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전). 4) humanymous: test(collector): derive expected engine_version from CARGO_PKG_VERSION (1일 전). 5) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (2일 전). 6) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (2일 전). 7) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2일 전). 8) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (2일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 17:45 KST. 1) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (3시간 전). 2) specfold: fix: make the test suite and init --upgrade portable to Windows (#5) (3시간 전). 3) jekyll-theme-modootoday: docs: eleven more demos move into the docs, blog and landing starters (4시간 전). 4) specfold: fix(remotes): do not hold the remote cache lock while loading a remote (#4) (5시간 전). 5) pmcp: ci(codeql): advanced setup that leaves the generated landing bundle out (#5) (5시간 전). 6) pmcp: fix: security alert pass (plugin tokio 1.54.1, slash trim, test regexes) (#4) (5시간 전). 7) envs: fix: code-scanning alert pass (keyring mask, script-tag regexes, registry name encoding) (#2) (5시간 전). 8) jekyll-theme-modootoday: build(deps-dev): Bump @axe-core/playwright (#11) (8시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-10 21:09 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-11 17:45 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: test(collector): derive expected engine_version from CARGO_PKG_VERSION (1일 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (2일 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (2일 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2일 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (2일 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(security): a scan catalog so a consuming repository can scan this package (#3) (3시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: fix: make the test suite and init --upgrade portable to Windows (#5) (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: eleven more demos move into the docs, blog and landing starters (4시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: fix(remotes): do not hold the remote cache lock while loading a remote (#4) (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: ci(codeql): advanced setup that leaves the generated landing bundle out (#5) (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix: security alert pass (plugin tokio 1.54.1, slash trim, test regexes) (#4) (5시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: fix: code-scanning alert pass (keyring mask, script-tag regexes, registry name encoding) (#2) (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: build(deps-dev): Bump @axe-core/playwright (#11) (8시간 전)
 
 </details>
 
