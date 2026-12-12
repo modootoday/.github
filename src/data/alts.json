@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 17:45 KST. 1) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (3시간 전). 2) specfold: fix: make the test suite and init --upgrade portable to Windows (#5) (3시간 전). 3) jekyll-theme-modootoday: docs: eleven more demos move into the docs, blog and landing starters (4시간 전). 4) specfold: fix(remotes): do not hold the remote cache lock while loading a remote (#4) (5시간 전). 5) pmcp: ci(codeql): advanced setup that leaves the generated landing bundle out (#5) (5시간 전). 6) pmcp: fix: security alert pass (plugin tokio 1.54.1, slash trim, test regexes) (#4) (5시간 전). 7) envs: fix: code-scanning alert pass (keyring mask, script-tag regexes, registry name encoding) (#2) (5시간 전). 8) jekyll-theme-modootoday: build(deps-dev): Bump @axe-core/playwright (#11) (8시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-12 13:49 KST. 1) pmcp: feat(project): a rule file inlines numbered rules from a declared source document (#6) (13시간 전). 2) jekyll-theme-modootoday: chore(release): 1.9.0 (13시간 전). 3) jekyll-theme-modootoday: feat: ten more demos move into the new saas and help-center starters (15시간 전). 4) specfold: release: 0.17.0 (16시간 전). 5) specfold: feat(check): L13 skips targets held in submodules that are not checked out (#6) (16시간 전). 6) jekyll-theme-modootoday: fix: the copy button no longer covers a long reference signature (17시간 전). 7) jekyll-theme-modootoday: fix: a reference signature keeps its old spacing in its new box (17시간 전). 8) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (23시간 전).",
   "activity_items": [
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "feat(project): a rule file inlines numbered rules from a declared source document (#6)",
+      "when": "13시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(release): 1.9.0",
+      "when": "13시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "feat: ten more demos move into the new saas and help-center starters",
+      "when": "15시간 전"
+    },
+    {
+      "repo": "specfold",
+      "url": "https://github.com/modootoday/specfold",
+      "msg": "release: 0.17.0",
+      "when": "16시간 전"
+    },
+    {
+      "repo": "specfold",
+      "url": "https://github.com/modootoday/specfold",
+      "msg": "feat(check): L13 skips targets held in submodules that are not checked out (#6)",
+      "when": "16시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix: the copy button no longer covers a long reference signature",
+      "when": "17시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix: a reference signature keeps its old spacing in its new box",
+      "when": "17시간 전"
+    },
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
       "msg": "chore(security): a scan catalog so a consuming repository can scan this package (#3)",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "fix: make the test suite and init --upgrade portable to Windows (#5)",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs: eleven more demos move into the docs, blog and landing starters",
-      "when": "4시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "fix(remotes): do not hold the remote cache lock while loading a remote (#4)",
-      "when": "5시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "ci(codeql): advanced setup that leaves the generated landing bundle out (#5)",
-      "when": "5시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "fix: security alert pass (plugin tokio 1.54.1, slash trim, test regexes) (#4)",
-      "when": "5시간 전"
-    },
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "fix: code-scanning alert pass (keyring mask, script-tag regexes, registry name encoding) (#2)",
-      "when": "5시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "build(deps-dev): Bump @axe-core/playwright (#11)",
-      "when": "8시간 전"
+      "when": "23시간 전"
     }
   ],
-  "activity_stamp": "2026-12-11 17:45 KST",
+  "activity_stamp": "2026-12-12 13:49 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
