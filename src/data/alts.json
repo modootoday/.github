@@ -1,23 +1,29 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-13 06:18 KST. 1) marketplace: feat(marketplace): reinforce Wave 1B open skills and record Codex CLI evals (#7) (2시간 전). 2) marketplace: feat(marketplace): reinforce Wave 1A open skills and record Codex CLI evals (#6) (3시간 전). 3) marketplace: feat(marketplace): extend skill metadata v1 schema, promotion checks, and catalog report (#5) (9시간 전). 4) pmcp: feat(project): a rule file inlines numbered rules from a declared source document (#6) (1일 전). 5) jekyll-theme-modootoday: chore(release): 1.9.0 (1일 전). 6) jekyll-theme-modootoday: feat: ten more demos move into the new saas and help-center starters (1일 전). 7) specfold: release: 0.17.0 (1일 전). 8) specfold: feat(check): L13 skips targets held in submodules that are not checked out (#6) (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-13 19:54 KST. 1) marketplace: feat(marketplace): add 4 Wave 2B open skills with Codex CLI evals (#10) (1시간 전). 2) marketplace: feat(marketplace): add 4 Wave 2A open skills with Codex CLI evals (#9) (8시간 전). 3) marketplace: feat(marketplace): reinforce Wave 1C open skills and record Codex CLI evals (#8) (9시간 전). 4) marketplace: feat(marketplace): reinforce Wave 1B open skills and record Codex CLI evals (#7) (15시간 전). 5) pmcp: feat(project): a rule file inlines numbered rules from a declared source document (#6) (1일 전). 6) jekyll-theme-modootoday: chore(release): 1.9.0 (1일 전). 7) jekyll-theme-modootoday: feat: ten more demos move into the new saas and help-center starters (1일 전). 8) specfold: release: 0.17.0 (1일 전).",
   "activity_items": [
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): reinforce Wave 1B open skills and record Codex CLI evals (#7)",
-      "when": "2시간 전"
+      "msg": "feat(marketplace): add 4 Wave 2B open skills with Codex CLI evals (#10)",
+      "when": "1시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): reinforce Wave 1A open skills and record Codex CLI evals (#6)",
-      "when": "3시간 전"
+      "msg": "feat(marketplace): add 4 Wave 2A open skills with Codex CLI evals (#9)",
+      "when": "8시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): extend skill metadata v1 schema, promotion checks, and catalog report (#5)",
+      "msg": "feat(marketplace): reinforce Wave 1C open skills and record Codex CLI evals (#8)",
       "when": "9시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(marketplace): reinforce Wave 1B open skills and record Codex CLI evals (#7)",
+      "when": "15시간 전"
     },
     {
       "repo": "pmcp",
@@ -42,15 +48,9 @@
       "url": "https://github.com/modootoday/specfold",
       "msg": "release: 0.17.0",
       "when": "1일 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "feat(check): L13 skips targets held in submodules that are not checked out (#6)",
-      "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-13 06:18 KST",
+  "activity_stamp": "2026-12-13 19:54 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
