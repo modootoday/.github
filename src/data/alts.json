@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-14 11:57 KST. 1) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (3시간 전). 2) marketplace: i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14) (6시간 전). 3) marketplace: growth-community(0.8.1): verify creator-topic-discovery consult gate on codex-cli (#13) (8시간 전). 4) marketplace: feat(marketplace): add Wave 5 skills, ko.md enrichments, and recover 3 held skills (#12) (11시간 전). 5) pmcp: feat(project): a rule file inlines numbered rules from a declared source document (#6) (2일 전). 6) jekyll-theme-modootoday: chore(release): 1.9.0 (2일 전). 7) jekyll-theme-modootoday: feat: ten more demos move into the new saas and help-center starters (2일 전). 8) specfold: release: 0.17.0 (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 08:57 KST. 1) jekyll-theme-modootoday: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (42분 전). 2) jekyll-theme-modootoday: chore: the changelog lists the season fix (42분 전). 3) jekyll-theme-modootoday: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전). 4) jekyll-theme-modootoday: chore(starters): the landing starter's home drops the sections it never used (2시간 전). 5) pmcp: fix(git): sync follows a submodule whose remote-tracking refs are stale (#7) (2시간 전). 6) marketplace: feat(wave8): add 7 GPT-6.3 Astra operational, multimodal, migration, and security skills (#19) (2시간 전). 7) marketplace: chore(marketplace): retire pmcp plugin and migrate skill-catalog-navigator to skill-factory (#18) (4시간 전). 8) marketplace: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (9시간 전).",
   "activity_items": [
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15)",
-      "when": "3시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix(layouts): an episode's kicker reads Season 1, not Season [n] 1",
+      "when": "42분 전"
     },
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14)",
-      "when": "6시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore: the changelog lists the season fix",
+      "when": "42분 전"
     },
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "growth-community(0.8.1): verify creator-topic-discovery consult gate on codex-cli (#13)",
-      "when": "8시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "feat: eight more demos move into the new company, oss, course and newsroom starters",
+      "when": "1시간 전"
     },
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): add Wave 5 skills, ko.md enrichments, and recover 3 held skills (#12)",
-      "when": "11시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(starters): the landing starter's home drops the sections it never used",
+      "when": "2시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(project): a rule file inlines numbered rules from a declared source document (#6)",
-      "when": "2일 전"
+      "msg": "fix(git): sync follows a submodule whose remote-tracking refs are stale (#7)",
+      "when": "2시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 1.9.0",
-      "when": "2일 전"
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(wave8): add 7 GPT-6.3 Astra operational, multimodal, migration, and security skills (#19)",
+      "when": "2시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "feat: ten more demos move into the new saas and help-center starters",
-      "when": "2일 전"
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "chore(marketplace): retire pmcp plugin and migrate skill-catalog-navigator to skill-factory (#18)",
+      "when": "4시간 전"
     },
     {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "release: 0.17.0",
-      "when": "2일 전"
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17)",
+      "when": "9시간 전"
     }
   ],
-  "activity_stamp": "2026-12-14 11:57 KST",
+  "activity_stamp": "2026-12-15 08:57 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
