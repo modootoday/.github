@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 08:57 KST. 1) jekyll-theme-modootoday: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (42분 전). 2) jekyll-theme-modootoday: chore: the changelog lists the season fix (42분 전). 3) jekyll-theme-modootoday: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전). 4) jekyll-theme-modootoday: chore(starters): the landing starter's home drops the sections it never used (2시간 전). 5) pmcp: fix(git): sync follows a submodule whose remote-tracking refs are stale (#7) (2시간 전). 6) marketplace: feat(wave8): add 7 GPT-6.3 Astra operational, multimodal, migration, and security skills (#19) (2시간 전). 7) marketplace: chore(marketplace): retire pmcp plugin and migrate skill-catalog-navigator to skill-factory (#18) (4시간 전). 8) marketplace: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (9시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 03:07 KST. 1) jekyll-theme-modootoday: feat: a site sets its color from three inputs mixed in oklab (#34) (1시간 전). 2) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1시간 전). 3) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (3시간 전). 4) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (10시간 전). 5) jekyll-theme-modootoday: chore(starters): move the starter gitlinks to their main (theme v1.10.0) (11시간 전). 6) jekyll-theme-modootoday: chore(release): the 1.10.0 Visual line names what the visual run reported (12시간 전). 7) jekyll-theme-modootoday: chore(release): 1.10.0 (12시간 전). 8) marketplace: feat(agent-orchestration): add skill-catalog-workflow-planner over existing MCP primitives (#21) (13시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-15 08:57 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-16 03:07 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (42분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore: the changelog lists the season fix (42분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): the landing starter's home drops the sections it never used (2시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(git): sync follows a submodule whose remote-tracking refs are stale (#7) (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave8): add 7 GPT-6.3 Astra operational, multimodal, migration, and security skills (#19) (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: chore(marketplace): retire pmcp plugin and migrate skill-catalog-navigator to skill-factory (#18) (4시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (9시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: a site sets its color from three inputs mixed in oklab (#34) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (3시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (10시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): move the starter gitlinks to their main (theme v1.10.0) (11시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.10.0 Visual line names what the visual run reported (12시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.10.0 (12시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(agent-orchestration): add skill-catalog-workflow-planner over existing MCP primitives (#21) (13시간 전)
 
 </details>
 
