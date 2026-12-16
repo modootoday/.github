@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 19:38 KST. 1) jekyll-theme-modootoday: chore(starters): move the starter gitlinks to their main (theme v1.11.0) (1시간 전). 2) jekyll-theme-modootoday: ci: the starter gitlinks job prints short submodule diffs when a shallow clone lacks parents (1시간 전). 3) jekyll-theme-modootoday: chore(release): the 1.11.0 Visual line names what the visual run reported (2시간 전). 4) jekyll-theme-modootoday: chore(release): 1.11.0 (3시간 전). 5) pmcp: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (16시간 전). 6) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (18시간 전). 7) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (19시간 전). 8) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (1일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 05:37 KST. 1) jekyll-theme-modootoday: chore(starters): move the starter gitlinks to their main (theme v1.12.0) (1시간 전). 2) jekyll-theme-modootoday: chore(release): the 1.12.0 Visual line names what the visual run reported (1시간 전). 3) envs: chore: start envs 1.0 under the Apache License 2.0 (1시간 전). 4) jekyll-theme-modootoday: chore(release): 1.12.0 (2시간 전). 5) jekyll-theme-modootoday: perf(css): the core sheet cap is re-measured at 5,120 bytes gzip (4시간 전). 6) pmcp: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (1일 전). 7) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1일 전). 8) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (1일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-16 19:38 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-17 05:37 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): move the starter gitlinks to their main (theme v1.11.0) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: ci: the starter gitlinks job prints short submodule diffs when a shallow clone lacks parents (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.11.0 Visual line names what the visual run reported (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.11.0 (3시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (16시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (18시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (19시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): move the starter gitlinks to their main (theme v1.12.0) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.12.0 Visual line names what the visual run reported (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore: start envs 1.0 under the Apache License 2.0 (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.12.0 (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: perf(css): the core sheet cap is re-measured at 5,120 bytes gzip (4시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (1일 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1일 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (1일 전)
 
 </details>
 
