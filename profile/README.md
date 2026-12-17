@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 12:57 KST. 1) envs: feat(store): envs-store - SQLite catalog, replay, read path, writer and trust record (P3 3b) (#8) (14분 전). 2) envs: feat(ingest): lossless dialects for dotenv 16, Node parseEnv and envs 0.x (P4 PR 1) (#9) (52분 전). 3) jekyll-theme-modootoday: docs(recipes): the CSP recipe has sections and a contents list (59분 전). 4) jekyll-theme-modootoday: docs(layouts): Marketing pages cover every layout in table order (59분 전). 5) jekyll-theme-modootoday: docs(i18n): Korean and Japanese layout tables and the ja first-page sample are translated (59분 전). 6) jekyll-theme-modootoday: docs(i18n): Japanese pages follow JLREQ spacing (59분 전). 7) pmcp: chore: release pmcp 0.49.0 (2시간 전). 8) pmcp: fix(skills): move the vite 7 fixture to 7.3.8 (2시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 21:06 KST. 1) jekyll-theme-modootoday: docs(spec): measure render-blocking stylesheets for E10 (8분 전). 2) jekyll-theme-modootoday: test(docs): read configuration keys from the key tables only (14분 전). 3) jekyll-theme-modootoday: docs(guides): name the crawler table's policies so they read as values (14분 전). 4) jekyll-theme-modootoday: ci(hooks): check the checker's stdlib-only requires before a push (14분 전). 5) envs: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전). 6) pmcp: chore: release pmcp 0.49.1 (7시간 전). 7) pmcp: fix(site): restore the landing bundle built from the locked dependencies (7시간 전). 8) pmcp: fix(deps): move semver to 7.8.6 for GHSA-rfgr-cjwv-66j6 (#15) (7시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-17 12:57 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-17 21:06 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(store): envs-store - SQLite catalog, replay, read path, writer and trust record (P3 3b) (#8) (14분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): lossless dialects for dotenv 16, Node parseEnv and envs 0.x (P4 PR 1) (#9) (52분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(recipes): the CSP recipe has sections and a contents list (59분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(layouts): Marketing pages cover every layout in table order (59분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(i18n): Korean and Japanese layout tables and the ja first-page sample are translated (59분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(i18n): Japanese pages follow JLREQ spacing (59분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.49.0 (2시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(skills): move the vite 7 fixture to 7.3.8 (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): measure render-blocking stylesheets for E10 (8분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): read configuration keys from the key tables only (14분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(guides): name the crawler table's policies so they read as values (14분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: ci(hooks): check the checker's stdlib-only requires before a push (14분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.49.1 (7시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(site): restore the landing bundle built from the locked dependencies (7시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(deps): move semver to 7.8.6 for GHSA-rfgr-cjwv-66j6 (#15) (7시간 전)
 
 </details>
 
