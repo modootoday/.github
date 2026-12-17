@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 05:37 KST. 1) jekyll-theme-modootoday: chore(starters): move the starter gitlinks to their main (theme v1.12.0) (1시간 전). 2) jekyll-theme-modootoday: chore(release): the 1.12.0 Visual line names what the visual run reported (1시간 전). 3) envs: chore: start envs 1.0 under the Apache License 2.0 (1시간 전). 4) jekyll-theme-modootoday: chore(release): 1.12.0 (2시간 전). 5) jekyll-theme-modootoday: perf(css): the core sheet cap is re-measured at 5,120 bytes gzip (4시간 전). 6) pmcp: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (1일 전). 7) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1일 전). 8) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (1일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 12:57 KST. 1) envs: feat(store): envs-store - SQLite catalog, replay, read path, writer and trust record (P3 3b) (#8) (14분 전). 2) envs: feat(ingest): lossless dialects for dotenv 16, Node parseEnv and envs 0.x (P4 PR 1) (#9) (52분 전). 3) jekyll-theme-modootoday: docs(recipes): the CSP recipe has sections and a contents list (59분 전). 4) jekyll-theme-modootoday: docs(layouts): Marketing pages cover every layout in table order (59분 전). 5) jekyll-theme-modootoday: docs(i18n): Korean and Japanese layout tables and the ja first-page sample are translated (59분 전). 6) jekyll-theme-modootoday: docs(i18n): Japanese pages follow JLREQ spacing (59분 전). 7) pmcp: chore: release pmcp 0.49.0 (2시간 전). 8) pmcp: fix(skills): move the vite 7 fixture to 7.3.8 (2시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-17 05:37 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-17 12:57 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): move the starter gitlinks to their main (theme v1.12.0) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.12.0 Visual line names what the visual run reported (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore: start envs 1.0 under the Apache License 2.0 (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.12.0 (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: perf(css): the core sheet cap is re-measured at 5,120 bytes gzip (4시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (1일 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1일 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (1일 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(store): envs-store - SQLite catalog, replay, read path, writer and trust record (P3 3b) (#8) (14분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): lossless dialects for dotenv 16, Node parseEnv and envs 0.x (P4 PR 1) (#9) (52분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(recipes): the CSP recipe has sections and a contents list (59분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(layouts): Marketing pages cover every layout in table order (59분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(i18n): Korean and Japanese layout tables and the ja first-page sample are translated (59분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(i18n): Japanese pages follow JLREQ spacing (59분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.49.0 (2시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(skills): move the vite 7 fixture to 7.3.8 (2시간 전)
 
 </details>
 
