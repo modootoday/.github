@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 02:08 KST. 1) pmcp: fix(hook): cover arks ws spawn and sandbox fork in Rust kinetic_switch (1분 전). 2) pmcp: feat(hooks): add opt-in lane_scoped mode for git.shared_checkout (1분 전). 3) pmcp: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (1분 전). 4) pmcp: feat(tui,pty): support agy --model, --prompt-interactive, and toolCall telemetry (26분 전). 5) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (15시간 전). 6) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (15시간 전). 7) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (15시간 전). 8) jekyll-theme-modootoday: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (15시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 06:26 KST. 1) marketplace: feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26) (7분 전). 2) pmcp: chore: release pmcp 0.50.0 (2시간 전). 3) pmcp: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (3시간 전). 4) pmcp: feat(tui): raise session and group memory ceilings for monorepo tooling (3시간 전). 5) pmcp: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (4시간 전). 6) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (20시간 전). 7) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (20시간 전). 8) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (20시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-19 02:08 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-19 06:26 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(hook): cover arks ws spawn and sandbox fork in Rust kinetic_switch (1분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): add opt-in lane_scoped mode for git.shared_checkout (1분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (1분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui,pty): support agy --model, --prompt-interactive, and toolCall telemetry (26분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (15시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26) (7분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.50.0 (2시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (3시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui): raise session and group memory ceilings for monorepo tooling (3시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (20시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (20시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (20시간 전)
 
 </details>
 
