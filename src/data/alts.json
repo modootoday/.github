@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 12:18 KST. 1) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (2시간 전). 2) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (2시간 전). 3) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (2시간 전). 4) jekyll-theme-modootoday: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (2시간 전). 5) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (4시간 전). 6) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (7시간 전). 7) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (10시간 전). 8) envs: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (12시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 20:47 KST. 1) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (10시간 전). 2) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (10시간 전). 3) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (10시간 전). 4) jekyll-theme-modootoday: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (10시간 전). 5) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (13시간 전). 6) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (16시간 전). 7) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (18시간 전). 8) envs: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (21시간 전).",
   "activity_items": [
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "test(docs): run the examples check only where the bundle has nokogiri",
-      "when": "2시간 전"
+      "when": "10시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "refactor(stubs): read git's file names in their own module",
-      "when": "2시간 전"
+      "when": "10시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "fix(docs): every docs parser takes an unquoted last_modified_at",
-      "when": "2시간 전"
+      "when": "10시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "docs: restamp the agents guide and rules reference; regenerate the CHANGELOG",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15)",
-      "when": "4시간 전"
-    },
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14)",
-      "when": "7시간 전"
-    },
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13)",
       "when": "10시간 전"
     },
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
+      "msg": "feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15)",
+      "when": "13시간 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14)",
+      "when": "16시간 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13)",
+      "when": "18시간 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
       "msg": "feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12)",
-      "when": "12시간 전"
+      "when": "21시간 전"
     }
   ],
-  "activity_stamp": "2026-12-18 12:18 KST",
+  "activity_stamp": "2026-12-18 20:47 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
