@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 20:47 KST. 1) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (10시간 전). 2) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (10시간 전). 3) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (10시간 전). 4) jekyll-theme-modootoday: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (10시간 전). 5) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (13시간 전). 6) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (16시간 전). 7) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (18시간 전). 8) envs: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (21시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 02:08 KST. 1) pmcp: fix(hook): cover arks ws spawn and sandbox fork in Rust kinetic_switch (1분 전). 2) pmcp: feat(hooks): add opt-in lane_scoped mode for git.shared_checkout (1분 전). 3) pmcp: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (1분 전). 4) pmcp: feat(tui,pty): support agy --model, --prompt-interactive, and toolCall telemetry (26분 전). 5) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (15시간 전). 6) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (15시간 전). 7) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (15시간 전). 8) jekyll-theme-modootoday: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (15시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-18 20:47 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-19 02:08 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (10시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (13시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (16시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (18시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (21시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(hook): cover arks ws spawn and sandbox fork in Rust kinetic_switch (1분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): add opt-in lane_scoped mode for git.shared_checkout (1분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (1분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui,pty): support agy --model, --prompt-interactive, and toolCall telemetry (26분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: restamp the agents guide and rules reference; regenerate the CHANGELOG (15시간 전)
 
 </details>
 
