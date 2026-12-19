@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 12:11 KST. 1) marketplace: feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28) (17분 전). 2) envs: ci(layouts): differential checks against pinned references (P4 PR 6a) (#17) (29분 전). 3) jekyll-theme-modootoday: docs: update roadmap and upgrade guide for 1.13 and refresh layout previews (1시간 전). 4) jekyll-theme-modootoday: docs(spec): record WP0 rechecks and 1.13 audit resolution (1시간 전). 5) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for roadmap and upgrade guides (1시간 전). 6) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for pl/fa homes (2시간 전). 7) envs: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (4시간 전). 8) envs: feat(ingest): expansion stages (P4 PR 4) (#16) (5시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 01:17 KST. 1) jekyll-theme-modootoday: test(seo): update expectations for data-nosnippet spans and author @id (2분 전). 2) jekyll-theme-modootoday: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (2분 전). 3) envs: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (16분 전). 4) pmcp: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (21분 전). 5) humanymous: feat(a11y): expand research gitlinks, PhysioNet pins, and parsers (28분 전). 6) jekyll-theme-modootoday: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (1시간 전). 7) jekyll-theme-modootoday: docs(spec): add international standards research and 1.14 ADRs (1시간 전). 8) envs: feat(cli): login, init, set, get, history, rollback, run, and doctor commands (P6 PR 1) (#22) (1시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-19 12:11 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-20 01:17 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28) (17분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: ci(layouts): differential checks against pinned references (P4 PR 6a) (#17) (29분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: update roadmap and upgrade guide for 1.13 and refresh layout previews (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): record WP0 rechecks and 1.13 audit resolution (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): stamp last_modified_at for roadmap and upgrade guides (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): stamp last_modified_at for pl/fa homes (2시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (4시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): expansion stages (P4 PR 4) (#16) (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(seo): update expectations for data-nosnippet spans and author @id (2분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (2분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (16분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (21분 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(a11y): expand research gitlinks, PhysioNet pins, and parsers (28분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): add international standards research and 1.14 ADRs (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): login, init, set, get, history, rollback, run, and doctor commands (P6 PR 1) (#22) (1시간 전)
 
 </details>
 

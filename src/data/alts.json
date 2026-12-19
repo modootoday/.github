@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 12:11 KST. 1) marketplace: feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28) (17분 전). 2) envs: ci(layouts): differential checks against pinned references (P4 PR 6a) (#17) (29분 전). 3) jekyll-theme-modootoday: docs: update roadmap and upgrade guide for 1.13 and refresh layout previews (1시간 전). 4) jekyll-theme-modootoday: docs(spec): record WP0 rechecks and 1.13 audit resolution (1시간 전). 5) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for roadmap and upgrade guides (1시간 전). 6) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for pl/fa homes (2시간 전). 7) envs: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (4시간 전). 8) envs: feat(ingest): expansion stages (P4 PR 4) (#16) (5시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 01:17 KST. 1) jekyll-theme-modootoday: test(seo): update expectations for data-nosnippet spans and author @id (2분 전). 2) jekyll-theme-modootoday: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (2분 전). 3) envs: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (16분 전). 4) pmcp: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (21분 전). 5) humanymous: feat(a11y): expand research gitlinks, PhysioNet pins, and parsers (28분 전). 6) jekyll-theme-modootoday: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (1시간 전). 7) jekyll-theme-modootoday: docs(spec): add international standards research and 1.14 ADRs (1시간 전). 8) envs: feat(cli): login, init, set, get, history, rollback, run, and doctor commands (P6 PR 1) (#22) (1시간 전).",
   "activity_items": [
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28)",
-      "when": "17분 전"
-    },
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "ci(layouts): differential checks against pinned references (P4 PR 6a) (#17)",
-      "when": "29분 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "test(seo): update expectations for data-nosnippet spans and author @id",
+      "when": "2분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs: update roadmap and upgrade guide for 1.13 and refresh layout previews",
+      "msg": "feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview",
+      "when": "2분 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23)",
+      "when": "16분 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21)",
+      "when": "21분 전"
+    },
+    {
+      "repo": "humanymous",
+      "url": "https://github.com/modootoday/humanymous",
+      "msg": "feat(a11y): expand research gitlinks, PhysioNet pins, and parsers",
+      "when": "28분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(spec): tighten 1.14 ADRs to latest-standard-only scope",
       "when": "1시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(spec): record WP0 rechecks and 1.13 audit resolution",
+      "msg": "docs(spec): add international standards research and 1.14 ADRs",
       "when": "1시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(docs): stamp last_modified_at for roadmap and upgrade guides",
-      "when": "1시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(docs): stamp last_modified_at for pl/fa homes",
-      "when": "2시간 전"
     },
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
-      "msg": "feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18)",
-      "when": "4시간 전"
-    },
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "feat(ingest): expansion stages (P4 PR 4) (#16)",
-      "when": "5시간 전"
+      "msg": "feat(cli): login, init, set, get, history, rollback, run, and doctor commands (P6 PR 1) (#22)",
+      "when": "1시간 전"
     }
   ],
-  "activity_stamp": "2026-12-19 12:11 KST",
+  "activity_stamp": "2026-12-20 01:17 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
