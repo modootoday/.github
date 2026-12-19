@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 06:26 KST. 1) marketplace: feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26) (7분 전). 2) pmcp: chore: release pmcp 0.50.0 (2시간 전). 3) pmcp: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (3시간 전). 4) pmcp: feat(tui): raise session and group memory ceilings for monorepo tooling (3시간 전). 5) pmcp: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (4시간 전). 6) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (20시간 전). 7) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (20시간 전). 8) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (20시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 12:11 KST. 1) marketplace: feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28) (17분 전). 2) envs: ci(layouts): differential checks against pinned references (P4 PR 6a) (#17) (29분 전). 3) jekyll-theme-modootoday: docs: update roadmap and upgrade guide for 1.13 and refresh layout previews (1시간 전). 4) jekyll-theme-modootoday: docs(spec): record WP0 rechecks and 1.13 audit resolution (1시간 전). 5) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for roadmap and upgrade guides (1시간 전). 6) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for pl/fa homes (2시간 전). 7) envs: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (4시간 전). 8) envs: feat(ingest): expansion stages (P4 PR 4) (#16) (5시간 전).",
   "activity_items": [
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26)",
-      "when": "7분 전"
+      "msg": "feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28)",
+      "when": "17분 전"
     },
     {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore: release pmcp 0.50.0",
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "ci(layouts): differential checks against pinned references (P4 PR 6a) (#17)",
+      "when": "29분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs: update roadmap and upgrade guide for 1.13 and refresh layout previews",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(spec): record WP0 rechecks and 1.13 audit resolution",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(docs): stamp last_modified_at for roadmap and upgrade guides",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(docs): stamp last_modified_at for pl/fa homes",
       "when": "2시간 전"
     },
     {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(tui): raise session and group memory ceilings for monorepo tooling",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks",
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18)",
       "when": "4시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "test(docs): run the examples check only where the bundle has nokogiri",
-      "when": "20시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "refactor(stubs): read git's file names in their own module",
-      "when": "20시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(docs): every docs parser takes an unquoted last_modified_at",
-      "when": "20시간 전"
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(ingest): expansion stages (P4 PR 4) (#16)",
+      "when": "5시간 전"
     }
   ],
-  "activity_stamp": "2026-12-19 06:26 KST",
+  "activity_stamp": "2026-12-19 12:11 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
