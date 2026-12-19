@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 01:17 KST. 1) jekyll-theme-modootoday: test(seo): update expectations for data-nosnippet spans and author @id (2분 전). 2) jekyll-theme-modootoday: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (2분 전). 3) envs: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (16분 전). 4) pmcp: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (21분 전). 5) humanymous: feat(a11y): expand research gitlinks, PhysioNet pins, and parsers (28분 전). 6) jekyll-theme-modootoday: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (1시간 전). 7) jekyll-theme-modootoday: docs(spec): add international standards research and 1.14 ADRs (1시간 전). 8) envs: feat(cli): login, init, set, get, history, rollback, run, and doctor commands (P6 PR 1) (#22) (1시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 05:43 KST. 1) envs: docs(protocol): add Hub v2 normative spec, primitives, and test vectors (#26) (1시간 전). 2) jekyll-theme-modootoday: feat(llms): add opt-in section shards and llms.txt v2 section links (1시간 전). 3) humanymous: feat(admin): add SRE Prometheus telemetry, console UX, and CLI key ops (2시간 전). 4) jekyll-theme-modootoday: test(search): write valid JSON in large search.json warning test (2시간 전). 5) jekyll-theme-modootoday: feat(search): add Search v2 language shards, heading anchors, and opt-in WebMCP (2시간 전). 6) humanymous: feat(gateway): add opt-in conditional deception and bounded tarpit (2시간 전). 7) envs: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (3시간 전). 8) envs: feat(cli): load, export, push, and status commands with push-ledger drift (P6 PR 3) (#24) (4시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-20 01:17 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-20 05:43 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(seo): update expectations for data-nosnippet spans and author @id (2분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (2분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (16분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (21분 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(a11y): expand research gitlinks, PhysioNet pins, and parsers (28분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): add international standards research and 1.14 ADRs (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): login, init, set, get, history, rollback, run, and doctor commands (P6 PR 1) (#22) (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: docs(protocol): add Hub v2 normative spec, primitives, and test vectors (#26) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(llms): add opt-in section shards and llms.txt v2 section links (1시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(admin): add SRE Prometheus telemetry, console UX, and CLI key ops (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(search): write valid JSON in large search.json warning test (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(search): add Search v2 language shards, heading anchors, and opt-in WebMCP (2시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(gateway): add opt-in conditional deception and bounded tarpit (2시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (3시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): load, export, push, and status commands with push-ledger drift (P6 PR 3) (#24) (4시간 전)
 
 </details>
 
