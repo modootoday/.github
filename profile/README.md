@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 05:43 KST. 1) envs: docs(protocol): add Hub v2 normative spec, primitives, and test vectors (#26) (1시간 전). 2) jekyll-theme-modootoday: feat(llms): add opt-in section shards and llms.txt v2 section links (1시간 전). 3) humanymous: feat(admin): add SRE Prometheus telemetry, console UX, and CLI key ops (2시간 전). 4) jekyll-theme-modootoday: test(search): write valid JSON in large search.json warning test (2시간 전). 5) jekyll-theme-modootoday: feat(search): add Search v2 language shards, heading anchors, and opt-in WebMCP (2시간 전). 6) humanymous: feat(gateway): add opt-in conditional deception and bounded tarpit (2시간 전). 7) envs: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (3시간 전). 8) envs: feat(cli): load, export, push, and status commands with push-ledger drift (P6 PR 3) (#24) (4시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 11:55 KST. 1) jekyll-theme-modootoday: fix(marketplace): resolve CI, starter drift, and CodeQL findings (43분 전). 2) jekyll-theme-modootoday: feat(marketplace): implement Static Agent Marketplace 0.1.0-draft reference (43분 전). 3) envs: feat(cli): add Hub v2 sync, control-plane commands, and TrustStore pinning (#29) (1시간 전). 4) jekyll-theme-modootoday: fix(check): use exact namespace equality for schemamap check (1시간 전). 5) jekyll-theme-modootoday: feat(seo): add AI usage preferences, NLWeb Schema Feeds, and Schema.org v30 checks (1시간 전). 6) envs: feat(server): add OIDC JWKS, control-plane API, and SSRF-hardened webhooks (#28) (2시간 전). 7) humanymous: chore(release): align workspace and adapters to v0.1.2 (2시간 전). 8) envs: feat(server): add Hub v2 core SQLite storage, auth, and HTTP API (#27) (3시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-20 05:43 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-20 11:55 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: docs(protocol): add Hub v2 normative spec, primitives, and test vectors (#26) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(llms): add opt-in section shards and llms.txt v2 section links (1시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(admin): add SRE Prometheus telemetry, console UX, and CLI key ops (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(search): write valid JSON in large search.json warning test (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(search): add Search v2 language shards, heading anchors, and opt-in WebMCP (2시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(gateway): add opt-in conditional deception and bounded tarpit (2시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (3시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): load, export, push, and status commands with push-ledger drift (P6 PR 3) (#24) (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(marketplace): resolve CI, starter drift, and CodeQL findings (43분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(marketplace): implement Static Agent Marketplace 0.1.0-draft reference (43분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): add Hub v2 sync, control-plane commands, and TrustStore pinning (#29) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(check): use exact namespace equality for schemamap check (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(seo): add AI usage preferences, NLWeb Schema Feeds, and Schema.org v30 checks (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add OIDC JWKS, control-plane API, and SSRF-hardened webhooks (#28) (2시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): align workspace and adapters to v0.1.2 (2시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add Hub v2 core SQLite storage, auth, and HTTP API (#27) (3시간 전)
 
 </details>
 
