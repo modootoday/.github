@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 11:55 KST. 1) jekyll-theme-modootoday: fix(marketplace): resolve CI, starter drift, and CodeQL findings (43분 전). 2) jekyll-theme-modootoday: feat(marketplace): implement Static Agent Marketplace 0.1.0-draft reference (43분 전). 3) envs: feat(cli): add Hub v2 sync, control-plane commands, and TrustStore pinning (#29) (1시간 전). 4) jekyll-theme-modootoday: fix(check): use exact namespace equality for schemamap check (1시간 전). 5) jekyll-theme-modootoday: feat(seo): add AI usage preferences, NLWeb Schema Feeds, and Schema.org v30 checks (1시간 전). 6) envs: feat(server): add OIDC JWKS, control-plane API, and SSRF-hardened webhooks (#28) (2시간 전). 7) humanymous: chore(release): align workspace and adapters to v0.1.2 (2시간 전). 8) envs: feat(server): add Hub v2 core SQLite storage, auth, and HTTP API (#27) (3시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 20:24 KST. 1) jekyll-theme-modootoday: chore(starters): move the starter gitlinks to their main (theme v1.14.0) (1시간 전). 2) jekyll-theme-modootoday: chore(release): 1.14.0 (2시간 전). 3) envs: chore(release): build Linux release binaries on Ubuntu 22.04 for 1.0.0-rc.3 (#34) (2시간 전). 4) jekyll-theme-modootoday: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (4시간 전). 5) envs: chore(release): bump to 1.0.0-rc.2 and fix Windows bash shell in release workflow (#33) (4시간 전). 6) envs: chore(release): wire tag release workflow for GitHub Release and GHCR envs-server (#32) (4시간 전). 7) envs: feat(cli): add Hub v2 RFC 8628 OAuth device flow auth and lease refresh (#31) (5시간 전). 8) jekyll-theme-modootoday: fix(marketplace): escape backslashes in CLI markdown help (6시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-20 11:55 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-20 20:24 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(marketplace): resolve CI, starter drift, and CodeQL findings (43분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(marketplace): implement Static Agent Marketplace 0.1.0-draft reference (43분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): add Hub v2 sync, control-plane commands, and TrustStore pinning (#29) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(check): use exact namespace equality for schemamap check (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(seo): add AI usage preferences, NLWeb Schema Feeds, and Schema.org v30 checks (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add OIDC JWKS, control-plane API, and SSRF-hardened webhooks (#28) (2시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): align workspace and adapters to v0.1.2 (2시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add Hub v2 core SQLite storage, auth, and HTTP API (#27) (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): move the starter gitlinks to their main (theme v1.14.0) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.14.0 (2시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): build Linux release binaries on Ubuntu 22.04 for 1.0.0-rc.3 (#34) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): bump to 1.0.0-rc.2 and fix Windows bash shell in release workflow (#33) (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): wire tag release workflow for GitHub Release and GHCR envs-server (#32) (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): add Hub v2 RFC 8628 OAuth device flow auth and lease refresh (#31) (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(marketplace): escape backslashes in CLI markdown help (6시간 전)
 
 </details>
 
