@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 05:56 KST. 1) jekyll-theme-modootoday: feat(starters): check marketplace artifacts in CI and update 1.15 docs (24분 전). 2) jekyll-theme-modootoday: docs: stamp 1.15 docs last_modified_at (24분 전). 3) jekyll-theme-modootoday: feat(records): support agent_marketplace SSOT and list key (50분 전). 4) jekyll-theme-modootoday: test: handle comma-separated robots noindex and authored llms shards (1시간 전). 5) envs: chore(release): prepare envs v1.0.0 (#35) (1시간 전). 6) humanymous: chore(release): skip research submodules in buildx and align v0.1.4 (2시간 전). 7) envs: chore(release): build Linux release binaries on Ubuntu 22.04 for 1.0.0-rc.3 (#34) (11시간 전). 8) envs: chore(release): bump to 1.0.0-rc.2 and fix Windows bash shell in release workflow (#33) (14시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 12:14 KST. 1) jekyll-theme-modootoday: test: move contributors_test under test/layouts/sections (48분 전). 2) jekyll-theme-modootoday: feat(components): add build-time c: contributors section and repo figures (48분 전). 3) jekyll-theme-modootoday: docs: stamp WP4 contributors docs (48분 전). 4) envs: chore(release): prepare envs v1.1.0 (#37) (1시간 전). 5) envs: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (1시간 전). 6) jekyll-theme-modootoday: test: use twin_of key in offline_test stub fixtures (2시간 전). 7) humanymous: chore(release): parallelize runtime Dockerfile build and align v0.1.5 (5시간 전). 8) envs: chore(release): prepare envs v1.0.0 (#35) (8시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-21 05:56 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-21 12:14 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(starters): check marketplace artifacts in CI and update 1.15 docs (24분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.15 docs last_modified_at (24분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(records): support agent_marketplace SSOT and list key (50분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test: handle comma-separated robots noindex and authored llms shards (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.0.0 (#35) (1시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): skip research submodules in buildx and align v0.1.4 (2시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): build Linux release binaries on Ubuntu 22.04 for 1.0.0-rc.3 (#34) (11시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): bump to 1.0.0-rc.2 and fix Windows bash shell in release workflow (#33) (14시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test: move contributors_test under test/layouts/sections (48분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(components): add build-time c: contributors section and repo figures (48분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp WP4 contributors docs (48분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.1.0 (#37) (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test: use twin_of key in offline_test stub fixtures (2시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): parallelize runtime Dockerfile build and align v0.1.5 (5시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.0.0 (#35) (8시간 전)
 
 </details>
 
