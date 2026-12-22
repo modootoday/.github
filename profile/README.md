@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-22 08:55 KST. 1) jekyll-theme-modootoday: docs: stamp 1.17.0 release pages and source_revs (16분 전). 2) jekyll-theme-modootoday: chore(release): 1.17.0 (16분 전). 3) jekyll-theme-modootoday: fix(check): eliminate widget regex backtracking and update test expectations (1시간 전). 4) jekyll-theme-modootoday: docs: refresh changelog for verifier fixes (1시간 전). 5) envs: chore(release): prepare envs v1.2.0 (#39) (6시간 전). 6) envs: feat(broker): add GitHub Actions OIDC broker-v1 client and Mode 2 CLI support (#38) (8시간 전). 7) envs: chore(release): prepare envs v1.1.0 (#37) (21시간 전). 8) envs: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (22시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-22 13:55 KST. 1) jekyll-theme-modootoday: docs: stamp 1.18.0 release pages and source_revs (5분 전). 2) jekyll-theme-modootoday: docs: restamp changelog.md for 1.18.0 (5분 전). 3) jekyll-theme-modootoday: chore(release): refresh docs-index and render_test for 1.18.0 (5분 전). 4) jekyll-theme-modootoday: chore(release): 1.18.0 (5분 전). 5) envs: chore(release): prepare envs v1.3.0 (#42) (1시간 전). 6) envs: fix(broker-cli): harden fail-closed probes, revoke errors, and doctor sync checks (#41) (2시간 전). 7) envs: feat(broker,cli): implement broker-v1.1 reconcile, 3-way doctor, and catalog inspect (#40) (4시간 전). 8) envs: chore(release): prepare envs v1.2.0 (#39) (11시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-22 08:55 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-22 13:55 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.17.0 release pages and source_revs (16분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.17.0 (16분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(check): eliminate widget regex backtracking and update test expectations (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: refresh changelog for verifier fixes (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.2.0 (#39) (6시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(broker): add GitHub Actions OIDC broker-v1 client and Mode 2 CLI support (#38) (8시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.1.0 (#37) (21시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (22시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.18.0 release pages and source_revs (5분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: restamp changelog.md for 1.18.0 (5분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): refresh docs-index and render_test for 1.18.0 (5분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.18.0 (5분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.3.0 (#42) (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: fix(broker-cli): harden fail-closed probes, revoke errors, and doctor sync checks (#41) (2시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(broker,cli): implement broker-v1.1 reconcile, 3-way doctor, and catalog inspect (#40) (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.2.0 (#39) (11시간 전)
 
 </details>
 
