@@ -1,29 +1,29 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 07:21 KST. 1) jekyll-theme-modootoday: fix(css): use mt-focus-ring mixin on carousel scroll markers (5시간 전). 2) jekyll-theme-modootoday: fix(check): harden SSRF IPv6 prefixes and audit report formatting (5시간 전). 3) jekyll-theme-modootoday: docs(platform): refresh docs-index nav and text twins (5시간 전). 4) jekyll-theme-modootoday: chore(platform): update changelog and docs last-modified stamps (5시간 전). 5) envs: ci(release): retry transient ghcr.io docker push errors (#46) (2일 전). 6) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (2일 전). 7) envs: chore(release): prepare envs v1.4.0 (#44) (2일 전). 8) envs: feat(broker): add P1 batch approvals, usage/rotation analytics, and v1 policy adopt (#43) (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 12:55 KST. 1) jekyll-theme-modootoday: fix(platform): resolve Batch C verifier P2 polish notes (8분 전). 2) jekyll-theme-modootoday: fix(platform): clear CodeQL marimo alert and align Batch C test assertions (8분 전). 3) jekyll-theme-modootoday: feat(platform): complete print, academic, IndieWeb, slides, charts, 30 locales, and O(N) scale (8분 전). 4) jekyll-theme-modootoday: fix(schema): normalize empty JSON objects across Ruby json versions (51분 전). 5) envs: ci(release): retry transient ghcr.io docker push errors (#46) (2일 전). 6) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (2일 전). 7) envs: chore(release): prepare envs v1.4.0 (#44) (2일 전). 8) envs: feat(broker): add P1 batch approvals, usage/rotation analytics, and v1 policy adopt (#43) (2일 전).",
   "activity_items": [
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(css): use mt-focus-ring mixin on carousel scroll markers",
-      "when": "5시간 전"
+      "msg": "fix(platform): resolve Batch C verifier P2 polish notes",
+      "when": "8분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(check): harden SSRF IPv6 prefixes and audit report formatting",
-      "when": "5시간 전"
+      "msg": "fix(platform): clear CodeQL marimo alert and align Batch C test assertions",
+      "when": "8분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(platform): refresh docs-index nav and text twins",
-      "when": "5시간 전"
+      "msg": "feat(platform): complete print, academic, IndieWeb, slides, charts, 30 locales, and O(N) scale",
+      "when": "8분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(platform): update changelog and docs last-modified stamps",
-      "when": "5시간 전"
+      "msg": "fix(schema): normalize empty JSON objects across Ruby json versions",
+      "when": "51분 전"
     },
     {
       "repo": "envs",
@@ -50,7 +50,7 @@
       "when": "2일 전"
     }
   ],
-  "activity_stamp": "2026-12-25 07:21 KST",
+  "activity_stamp": "2026-12-25 12:55 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
