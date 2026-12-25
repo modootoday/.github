@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 12:55 KST. 1) jekyll-theme-modootoday: fix(platform): resolve Batch C verifier P2 polish notes (8분 전). 2) jekyll-theme-modootoday: fix(platform): clear CodeQL marimo alert and align Batch C test assertions (8분 전). 3) jekyll-theme-modootoday: feat(platform): complete print, academic, IndieWeb, slides, charts, 30 locales, and O(N) scale (8분 전). 4) jekyll-theme-modootoday: fix(schema): normalize empty JSON objects across Ruby json versions (51분 전). 5) envs: ci(release): retry transient ghcr.io docker push errors (#46) (2일 전). 6) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (2일 전). 7) envs: chore(release): prepare envs v1.4.0 (#44) (2일 전). 8) envs: feat(broker): add P1 batch approvals, usage/rotation analytics, and v1 policy adopt (#43) (2일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 21:51 KST. 1) jekyll-theme-modootoday: chore(release): prepare v2.6.0 (58분 전). 2) jekyll-theme-modootoday: chore(docs): refresh release-prep stamps (58분 전). 3) jekyll-theme-modootoday: test(build): isolate plugin load and update 3-job release workflow test (1시간 전). 4) jekyll-theme-modootoday: chore(docs): refresh roadmap stamps (1시간 전). 5) envs: ci(release): retry transient ghcr.io docker push errors (#46) (3일 전). 6) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (3일 전). 7) envs: chore(release): prepare envs v1.4.0 (#44) (3일 전). 8) envs: feat(broker): add P1 batch approvals, usage/rotation analytics, and v1 policy adopt (#43) (3일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-25 12:55 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-25 21:51 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(platform): resolve Batch C verifier P2 polish notes (8분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(platform): clear CodeQL marimo alert and align Batch C test assertions (8분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(platform): complete print, academic, IndieWeb, slides, charts, 30 locales, and O(N) scale (8분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(schema): normalize empty JSON objects across Ruby json versions (51분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: ci(release): retry transient ghcr.io docker push errors (#46) (2일 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (2일 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.4.0 (#44) (2일 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(broker): add P1 batch approvals, usage/rotation analytics, and v1 policy adopt (#43) (2일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): prepare v2.6.0 (58분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release-prep stamps (58분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(build): isolate plugin load and update 3-job release workflow test (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh roadmap stamps (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: ci(release): retry transient ghcr.io docker push errors (#46) (3일 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (3일 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.4.0 (#44) (3일 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(broker): add P1 batch approvals, usage/rotation analytics, and v1 policy adopt (#43) (3일 전)
 
 </details>
 
