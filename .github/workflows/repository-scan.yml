@@ -50,6 +50,10 @@ on:
       specfold-version:
         type: string
         default: v0.11.0
+      runner-label:
+        description: "Optional self-hosted runner label for private callers; ignored for public repositories."
+        type: string
+        default: ""
     secrets:
       npm-read-token:
         description: Read-only token for the private scanner package; needed only for scanner npm.
@@ -59,9 +63,9 @@ permissions:
   contents: read
 
 jobs:
-  # The org runner group refuses public repositories, so only a private caller takes CI_RUNNER_LABEL.
+  # The org runner group refuses public repositories, so only a private caller takes runner-label or CI_RUNNER_LABEL.
   scan:
-    runs-on: ${{ github.event.repository.private && (vars.CI_RUNNER_LABEL || 'ubuntu-latest') || 'ubuntu-latest' }}
+    runs-on: ${{ github.event.repository.private && (inputs.runner-label || vars.CI_RUNNER_LABEL || 'ubuntu-latest') || 'ubuntu-latest' }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -90,6 +94,7 @@ jobs:
           fi
           dir="$RUNNER_TEMP/scanner"
           mkdir -p "$dir"
+          trap 'rm -f "$dir/.npmrc"' EXIT
           printf '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}\n' > "$dir/.npmrc"
           npm install --prefix "$dir" --userconfig "$dir/.npmrc" --ignore-scripts --no-audit --no-fund \
             "@modootoday/devtools-security-audit@$SCANNER_VERSION"
@@ -132,7 +137,7 @@ jobs:
 
   spec:
     if: inputs.spec
-    runs-on: ${{ github.event.repository.private && (vars.CI_RUNNER_LABEL || 'ubuntu-latest') || 'ubuntu-latest' }}
+    runs-on: ${{ github.event.repository.private && (inputs.runner-label || vars.CI_RUNNER_LABEL || 'ubuntu-latest') || 'ubuntu-latest' }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
