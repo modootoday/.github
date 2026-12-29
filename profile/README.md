@@ -84,15 +84,15 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 00:10 KST. 1) jekyll-theme-modootoday: chore(starters): sync 14 starter gitlinks to v2.14.1 (10시간 전). 2) jekyll-theme-modootoday: chore(release): 2.14.1 (11시간 전). 3) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (11시간 전). 4) jekyll-theme-modootoday: chore(changelog): update unreleased notes (14시간 전). 5) marketplace: feat(spec-authoring): add spec-first-project-bootstrap open skill with Claude verification (#29) (1일 전). 6) envs: ci(release): retry transient ghcr.io docker push errors (#46) (6일 전). 7) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (6일 전). 8) envs: chore(release): prepare envs v1.4.0 (#44) (6일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 10:22 KST. 1) jekyll-theme-modootoday: chore(starters): sync 14 starter gitlinks to v2.15.0 (1시간 전). 2) jekyll-theme-modootoday: docs(spec): archive v2.15.0 master plan (4시간 전). 3) jekyll-theme-modootoday: chore(release): 2.15.0 (4시간 전). 4) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (4시간 전). 5) marketplace: feat(spec-authoring): add spec-first-project-bootstrap open skill with Claude verification (#29) (2일 전). 6) envs: ci(release): retry transient ghcr.io docker push errors (#46) (6일 전). 7) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (6일 전). 8) envs: chore(release): prepare envs v1.4.0 (#44) (6일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-29 00:10 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-29 10:22 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): sync 14 starter gitlinks to v2.14.1 (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.14.1 (11시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release last_modified_at and source_revs stamps (11시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(changelog): update unreleased notes (14시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add spec-first-project-bootstrap open skill with Claude verification (#29) (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): sync 14 starter gitlinks to v2.15.0 (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): archive v2.15.0 master plan (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.15.0 (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release last_modified_at and source_revs stamps (4시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add spec-first-project-bootstrap open skill with Claude verification (#29) (2일 전)
 - <a href="https://github.com/modootoday/envs">envs</a>: ci(release): retry transient ghcr.io docker push errors (#46) (6일 전)
 - <a href="https://github.com/modootoday/envs">envs</a>: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (6일 전)
 - <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.4.0 (#44) (6일 전)
