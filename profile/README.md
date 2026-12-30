@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 13:14 KST. 1) jekyll-theme-modootoday: fix(security): harden JWS, Origin, code directive, and inline config parsing (4시간 전). 2) jekyll-theme-modootoday: fix(components): sync colocated subscribe template escaping (4시간 전). 3) jekyll-theme-modootoday: chore(docs): update unreleased changelog (4시간 전). 4) jekyll-theme-modootoday: chore(docs): refresh CLI last-modified stamps (4시간 전). 5) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (17시간 전). 6) marketplace: feat(spec-authoring): add spec-first-project-bootstrap open skill with Claude verification (#29) (3일 전). 7) envs: ci(release): retry transient ghcr.io docker push errors (#46) (7일 전). 8) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (7일 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 22:26 KST. 1) marketplace: feat(marketplace): remediate and verify Batch 2 held skills on codex-cli (#34) (3분 전). 2) jekyll-theme-modootoday: fix(review): close verifier-r2 P2 notes and restore CLI table (31분 전). 3) jekyll-theme-modootoday: fix(links): avoid parenthesized Liquid filter args (31분 전). 4) jekyll-theme-modootoday: chore(docs): refresh CLI timestamps and changelog (31분 전). 5) jekyll-theme-modootoday: chore(changelog): refresh unreleased entry (31분 전). 6) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 2 open plugins (#33) (2시간 전). 7) marketplace: feat(marketplace): remediate and verify Batch 1 held skills on codex-cli (#32) (3시간 전). 8) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 1 open plugins (#31) (7시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-30 13:14 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-30 22:26 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(security): harden JWS, Origin, code directive, and inline config parsing (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(components): sync colocated subscribe template escaping (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): update unreleased changelog (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh CLI last-modified stamps (4시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (17시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add spec-first-project-bootstrap open skill with Claude verification (#29) (3일 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: ci(release): retry transient ghcr.io docker push errors (#46) (7일 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (7일 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 2 held skills on codex-cli (#34) (3분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(review): close verifier-r2 P2 notes and restore CLI table (31분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(links): avoid parenthesized Liquid filter args (31분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh CLI timestamps and changelog (31분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(changelog): refresh unreleased entry (31분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 2 open plugins (#33) (2시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 1 held skills on codex-cli (#32) (3시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 1 open plugins (#31) (7시간 전)
 
 </details>
 
