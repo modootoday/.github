@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    uses: modootoday/x.ws.github/.github/workflows/ci-reusable.yml@1fceeba4f829c3d6cd2a0cc6009d4830c2177918
+    with:
+      single-group-ci: true
+      scripts: build typecheck test spec:check
