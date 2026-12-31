@@ -84,18 +84,18 @@ $ spec check
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 공개 저장소의 최근 커밋" src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 08:06 KST. 1) marketplace: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (34분 전). 2) jekyll-theme-modootoday: chore(starters): bump gitlinks to v2.18.0 (1시간 전). 3) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (7시간 전). 4) marketplace: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (9시간 전). 5) jekyll-theme-modootoday: docs(spec): archive v2.18.0 Option B plan (9시간 전). 6) jekyll-theme-modootoday: chore(release): 2.18.0 (9시간 전). 7) jekyll-theme-modootoday: chore(docs): refresh release timestamps (9시간 전). 8) marketplace: feat(marketplace): remediate and verify Batch 2 held skills on codex-cli (#34) (9시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 13:25 KST. 1) jekyll-theme-modootoday: chore(release): 2.19.1 (50분 전). 2) jekyll-theme-modootoday: chore(docs): refresh last-modified stamps for 2.19.1 (50분 전). 3) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 6 open plugins (#42) (55분 전). 4) jekyll-theme-modootoday: fix(layouts): inject image_dims via links/content across all layouts (1시간 전). 5) jekyll-theme-modootoday: chore(changelog): refresh Unreleased entry (1시간 전). 6) marketplace: feat(marketplace): remediate 6 held Batch 5 skills for codex-cli verification (#41) (2시간 전). 7) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 5 open plugins (#40) (3시간 전). 8) marketplace: feat(marketplace): remediate 7 held Batch 4 skills for codex-cli verification (#39) (3시간 전)." src="https://raw.githubusercontent.com/modootoday/.github/main/profile/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-31 08:06 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-31 13:25 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (34분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): bump gitlinks to v2.18.0 (1시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (7시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (9시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): archive v2.18.0 Option B plan (9시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.18.0 (9시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release timestamps (9시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 2 held skills on codex-cli (#34) (9시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.19.1 (50분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh last-modified stamps for 2.19.1 (50분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 6 open plugins (#42) (55분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(layouts): inject image_dims via links/content across all layouts (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(changelog): refresh Unreleased entry (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate 6 held Batch 5 skills for codex-cli verification (#41) (2시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 5 open plugins (#40) (3시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate 7 held Batch 4 skills for codex-cli verification (#39) (3시간 전)
 
 </details>
 
