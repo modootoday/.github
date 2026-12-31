@@ -1,0 +1,6 @@
+{
+  "name": "ModooToday Datalab CI",
+  "description": "Private repository CI routed strictly to the shared datalab JIT runner group (no GitHub-Hosted ubuntu-latest).",
+  "iconName": "octicon shield-check",
+  "categories": ["ModooToday", "CI"]
+}

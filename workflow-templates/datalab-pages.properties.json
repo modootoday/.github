@@ -1,0 +1,6 @@
+{
+  "name": "ModooToday Datalab GitHub Pages",
+  "description": "Docker-free Jekyll GitHub Pages build and deploy routed to the shared datalab JIT runner group.",
+  "iconName": "octicon globe",
+  "categories": ["ModooToday", "Pages"]
+}

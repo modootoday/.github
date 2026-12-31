@@ -1,0 +1,29 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  pull_request:
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pages:
+    uses: modootoday/x.ws.github/.github/workflows/pages-reusable.yml@1fceeba4f829c3d6cd2a0cc6009d4830c2177918
+    with:
+      source-dir: ./site
+      destination-dir: ./_site
+      run-modootoday-check: true
+      run-search-vectors-check: true
