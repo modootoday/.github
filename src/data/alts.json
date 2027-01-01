@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 13:42 KST. 1) jekyll-theme-modootoday: docs(stamps): refresh release timestamps (4분 전). 2) jekyll-theme-modootoday: docs(stamps): refresh changelog timestamp (4분 전). 3) jekyll-theme-modootoday: docs(changelog): wrap v2.22.0 changelog tokens for 360px layout (4분 전). 4) jekyll-theme-modootoday: chore(release): prepare v2.22.0 (4분 전). 5) marketplace: feat: remediate 9 held batch 10 skills for codex-cli verification (#51) (45분 전). 6) marketplace: feat: backfill batch 10 codex-cli verification for 5 skills (#50) (1시간 전). 7) marketplace: feat: remediate 7 held batch 9 skills for codex-cli verification (#49) (3시간 전). 8) marketplace: feat: backfill batch 9 codex-cli verification for 6 skills (#48) (3시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 23:12 KST. 1) marketplace: feat: remediate 15 held batch 12 skills for codex-cli verification (#55) (1시간 전). 2) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for v2.23.0 (2시간 전). 3) jekyll-theme-modootoday: chore(release): 2.23.0 (2시간 전). 4) marketplace: feat: add codex-cli verification badges for 19 batch 12 skills (#54) (4시간 전). 5) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for squashed Option A commit (4시간 전). 6) jekyll-theme-modootoday: docs(changelog): update Unreleased notes for Option A (4시간 전). 7) marketplace: feat: remediate 7 held batch 11 skills for codex-cli verification (#53) (6시간 전). 8) marketplace: feat: add codex-cli verification badges for 6 batch 11 skills (#52) (8시간 전).",
   "activity_items": [
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(stamps): refresh release timestamps",
-      "when": "4분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(stamps): refresh changelog timestamp",
-      "when": "4분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(changelog): wrap v2.22.0 changelog tokens for 360px layout",
-      "when": "4분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): prepare v2.22.0",
-      "when": "4분 전"
-    },
-    {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: remediate 9 held batch 10 skills for codex-cli verification (#51)",
-      "when": "45분 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: backfill batch 10 codex-cli verification for 5 skills (#50)",
+      "msg": "feat: remediate 15 held batch 12 skills for codex-cli verification (#55)",
       "when": "1시간 전"
     },
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: remediate 7 held batch 9 skills for codex-cli verification (#49)",
-      "when": "3시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(stamps): refresh last_modified_at for v2.23.0",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(release): 2.23.0",
+      "when": "2시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: backfill batch 9 codex-cli verification for 6 skills (#48)",
-      "when": "3시간 전"
+      "msg": "feat: add codex-cli verification badges for 19 batch 12 skills (#54)",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(stamps): refresh last_modified_at for squashed Option A commit",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(changelog): update Unreleased notes for Option A",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat: remediate 7 held batch 11 skills for codex-cli verification (#53)",
+      "when": "6시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat: add codex-cli verification badges for 6 batch 11 skills (#52)",
+      "when": "8시간 전"
     }
   ],
-  "activity_stamp": "2027-01-01 13:42 KST",
+  "activity_stamp": "2027-01-01 23:12 KST",
   "card-biz": "모두의오늘 비즈 (대상: 사업자 · 대행사) – 브랜드의 오늘을, 근거가 남는 운영 결과로.. 제작 · 검토 · 승인 · 발행 · 고객사별 데이터 분리. 시작하기: biz.modoo.today",
   "card-codex": "SOLA Codex (대상: 데이터 · 분석) – 콘텐츠 품질 점수를 계산하는 방식을 공개한 문서. 가이드북 · 분류 체계 · 용어집. 읽어보기: codex.datalab.tools",
   "card-datalab": "데이터랩툴즈 헬퍼 (대상: 창작자 · 마케터) – 보던 화면을 분석 도구로 바꾸는 브라우저 헬퍼. 위젯 143개 · AIO 사이드패널 · MCP 브리지. 설치하기: datalab.tools",
